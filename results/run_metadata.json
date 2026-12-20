@@ -1,0 +1,38 @@
+{
+  "accession": "GSE145197",
+  "raw_sha256": "5b35e9a21371943939acfde585dcde4e0c8e58793779a14b6eb30176ddf9b750",
+  "number_of_libraries": 10,
+  "cells": 18378,
+  "random_seed": 827,
+  "depth_fractions": [
+    1.0,
+    0.5,
+    0.25,
+    0.1
+  ],
+  "repeats": 5,
+  "core_genes": [
+    "arntl",
+    "clock",
+    "npas2",
+    "per1",
+    "per2",
+    "per3",
+    "cry1",
+    "cry2",
+    "nr1d1",
+    "nr1d2",
+    "dbp",
+    "tef",
+    "hlf",
+    "rora",
+    "rorc",
+    "bhlhe40",
+    "bhlhe41",
+    "nfil3",
+    "csnk1d",
+    "csnk1e"
+  ],
+  "additional_genes": 30,
+  "target": "Library collection Zeitgeber time (ZT), not true intracellular phase"
+}
